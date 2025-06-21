@@ -6,10 +6,8 @@
 <p dir="ltr"><span><img src="https://healyourheartacademy.com/wp-content/uploads/2025/03/womenmeditate.webp" border="0" alt="" width="491" height="400" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
 <p dir="ltr"><span></span></p>
 <h2 dir="ltr" style="text-align: justify;"><span>How to Recognize and Heal from an Emotionally Unavailable Relationship?&nbsp;</span></h2>
-<p style="text-align: justify;" dir="ltr"><span>The tough part comes next</span><span>:</span><span> the healing part after a breakup</span><span>. </span><span>So,</span><span> </span><span><strong>healing heart coach</strong> </span><span>can help you to make things better</span><span>. </span><span>This is not a universal procedure. There are days when you are fine and the other day, you are going to weep because of a song or any memory. It is completely normal.</span></p>
-<p style="text-align: justify;"><strong>&nbsp;</strong></p>
-<p style="text-align: justify;" dir="ltr"><span>Here are some gentle tips to help you heal your heart:</span></p>
-<p style="text-align: justify;"><strong>&nbsp;</strong></p>
+<p style="text-align: justify;" dir="ltr"><span>The tough part comes next</span><span>:</span><span> the healing part after a breakup</span><span>. </span><span>So,</span><span> </span><span><strong>healing heart coach</strong> </span><span>can help you to make things better</span><span>. </span><span>This is not a universal procedure. There are days when you are fine and the other day, you are going to weep because of a song or any memory. It is completely normal.</span><strong>&nbsp;</strong></p>
+<p style="text-align: justify;" dir="ltr"><span>Here are some gentle tips to help you heal your heart:</span><strong>&nbsp;</strong></p>
 <ul style="text-align: justify;">
 <li dir="ltr" aria-level="1">
 <p dir="ltr"><span>Be open to emotion. Do not hold your feelings in. So you should have to. Journal. Chat up a friend. Experience all the emotions.</span></p>
